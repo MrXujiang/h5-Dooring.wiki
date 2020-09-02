@@ -1,1 +1,1 @@
-h5-Dooring(徐小夕)
+强大的H5开源编辑器h5-Dooring(徐小夕)
